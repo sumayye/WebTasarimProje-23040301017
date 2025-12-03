@@ -1,0 +1,1532 @@
+/* Anasayfa hoşgeldin kutusu */
+.welcome-box {
+    max-width: 700px;
+    margin: 40px auto 0 auto;
+    background: linear-gradient(120deg, #f8e1f3 0%, #fce4ec 60%, #f9e6f7 100%);
+    border-radius: 22px;
+    box-shadow: 0 8px 32px rgba(8, 7, 8, 0.13);
+    padding: 3px 3px 60px 3px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.welcome-content h2 {
+    color: #f347ca;
+    margin-bottom: 12px;
+    font-size: 2rem;
+}
+.welcome-icon {
+    font-size: 2.7rem;
+    color: #f347ca;
+    margin-bottom: 10px;
+    animation: welcome-bounce 1.6s infinite alternate;
+}
+.welcome-subtitle {
+    font-size: 1.15rem;
+    color: #a443a6;
+    margin-bottom: 10px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+.welcome-content p {
+    color: #7a226b;
+    font-size: 1.13rem;
+    margin: 0;
+}
+.welcome-links {
+    margin-top: 22px;
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+.welcome-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: linear-gradient(90deg, #f673bb, #f347ca);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 1rem;
+    box-shadow: 0 2px 8px rgba(243, 71, 202, 0.08);
+    transition: background 0.2s, transform 0.2s;
+}
+.welcome-btn:hover {
+    background: linear-gradient(90deg, #f347ca, #f673bb);
+    transform: translateY(-2px) scale(1.04);
+}
+@keyframes welcome-bounce {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-8px); }
+}
+/* Blog açıklama kutusu */
+.blog-description {
+    background: linear-gradient(90deg, #f8e1f3 0%, #fce4ec 100%);
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(243, 71, 202, 0.08);
+    padding: 22px 28px;
+    margin: 0 auto 32px auto;
+    max-width: 900px;
+    font-size: 1.13rem;
+    color: #7a226b;
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 0.01em;
+    border-left: 6px solid #f347ca;
+    border-right: 6px solid #f347ca;
+}
+        /* Genel Stil Ayarları */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* body etiketi, tüm sayfa için geçerli olacak ayarları içerir. */
+        body {
+            /* Okunabilir bir yazı tipi ailesi belirleriz. */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            /* Satır aralığını ayarlar. */
+            background-color: #fae4f1;
+            /* Sayfanın açık gri arka plan rengi. */
+            color: #dd47ae;
+            /* Okunabilir koyu metin rengi. */
+            margin: 0;
+            padding: 0;
+            
+        }
+
+        .ust-menu {
+            position: fixed;
+            /* Header'ı sayfaya sabitler. */
+
+            width: 100%;
+            display: flex;
+            /* İçerikleri yatayda hizalar. */
+            justify-content: space-around;
+            /* Logo ve menü arasına boşluk bırakır. */
+            align-items: center;
+            /* İçerikleri dikeyde ortalar. */
+            padding: 20px 0px;
+            background-color: #111827;
+            /* Arka plan rengi. */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            /* Hafif bir gölge efekti ekler. */
+            z-index: 1000;
+            /* Sayfanın diğer elemanlarının üstünde durmasını sağlar. */
+
+        }
+
+
+        /* Logo Stili */
+        .ust-menu .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #b31190;
+            text-decoration: none;
+            margin-left: 50px;
+
+        }
+        .gradient-text {
+    background: linear-gradient(to right, #e5c0e7, #c1025e); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    background-clip: text;
+    color: transparent;
+}
+
+        /* Navigasyon Listesi Stili */
+        .navigasyon ul {
+            list-style: none;
+            /* Madde işaretlerini kaldırır. */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            /* Linkleri yan yana sıralar. */
+        }
+
+        .navigasyon li {
+            margin-left: 30px;
+            /* Her bir link arasına boşluk bırakır. */
+        }
+
+        .navigasyon a {
+            text-decoration: none;
+            color: #faf9f9;
+            font-weight: 500;
+            transition: color 0.3s;
+            /* Renk geçişine animasyon ekler. */
+        }
+
+        .navigasyon a:hover {
+            color: #fa61ae;
+            /* Mouse üzerine geldiğinde rengi değiştirir. */
+        }
+
+        .main {
+            padding-top: 92px;
+        }
+
+        /* Ana Sayfa Bölümü */
+        /* #anasayfa etiketi, içeriği dikey ve yatay olarak ortalar. */
+        .anasayfa {
+            display: flex;
+            justify-content: center;
+            /* İçeriği dikeyde ortalar. */
+            align-items: center;
+            /* İçeriği yatayda ortalar. */
+            text-align: center;
+            /* Metni merkeze hizalar. */
+            height: 60vh;
+            /* Sayfanın tam yüksekliğini kaplar. */
+            padding: 20px;
+        }
+
+        /* Başlık Stili */
+        .anasayfa h1 {
+            font-size: 3rem;
+            /* Başlık font büyüklüğü. */
+            margin-bottom: 0.5rem;
+            /* Başlık ile paragraf arasına boşluk bırakır. */
+            color: #322c32;
+
+        }
+
+        .isim {
+            background: linear-gradient(to right, #da87de, #ee0979);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* Paragraf Stili */
+        .anasayfa p {
+            font-size: 1.5rem;
+            /* Paragraf font büyüklüğü. */
+            margin-top: 0;
+            color: #033262;
+            max-width: 600px;
+            /* Metnin çok geniş yayılmasını engeller. */
+        }
+
+        /* SOL BÖLÜM - Profil fotoğrafı konteyneri */
+        .sol-bolum {
+            flex-basis: 40%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        /* Animasyon konteyneri - profil fotoğrafının arkasında */
+        .animation-background {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Yüzen balonlar */
+        .floating-bubble {
+            position: absolute;
+            border-radius: 50%;
+            background: linear-gradient(45deg, rgba(255, 105, 180, 0.6), rgba(255, 182, 193, 0.4));
+            animation: floatUpDown 6s ease-in-out infinite;
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+        }
+
+        .floating-bubble:nth-child(1) {
+            width: 50px;
+            height: 50px;
+            top: 10%;
+            left: 15%;
+            animation-delay: -1s;
+            animation-duration: 5s;
+        }
+
+        .floating-bubble:nth-child(2) {
+            width: 30px;
+            height: 30px;
+            top: 60%;
+            left: 5%;
+            animation-delay: -2s;
+            animation-duration: 7s;
+        }
+
+        .floating-bubble:nth-child(3) {
+            width: 60px;
+            height: 60px;
+            top: 20%;
+            right: 10%;
+            animation-delay: -3s;
+            animation-duration: 6s;
+        }
+
+        .floating-bubble:nth-child(4) {
+            width: 25px;
+            height: 25px;
+            top: 70%;
+            right: 20%;
+            animation-delay: -4s;
+            animation-duration: 5.5s;
+        }
+
+        .floating-bubble:nth-child(5) {
+            width: 40px;
+            height: 40px;
+            top: 40%;
+            left: 0%;
+            animation-delay: -5s;
+            animation-duration: 8s;
+        }
+
+        .floating-bubble:nth-child(6) {
+            width: 35px;
+            height: 35px;
+            top: 80%;
+            right: 5%;
+            animation-delay: -2.5s;
+            animation-duration: 6.5s;
+        }
+
+        /* Dönen pembe çemberler */
+        .rotating-ring {
+            position: absolute;
+            border: 2px solid rgba(255, 105, 180, 0.3);
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .rotating-ring:nth-child(7) {
+            width: 320px;
+            height: 320px;
+            animation: rotateClockwise 20s linear infinite;
+            border-top-color: rgba(238, 9, 121, 0.6);
+            border-right-color: rgba(218, 135, 222, 0.4);
+        }
+
+        .rotating-ring:nth-child(8) {
+            width: 360px;
+            height: 360px;
+            animation: rotateCounterClockwise 25s linear infinite;
+            border-left-color: rgba(255, 182, 193, 0.5);
+            border-bottom-color: rgba(255, 105, 180, 0.3);
+        }
+
+        /* Küçük parlayan kalpler */
+        .sparkle-heart {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: #ff69b4;
+            animation: sparkleHeartbeat 2s ease-in-out infinite;
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+        }
+
+        .sparkle-heart:nth-child(9) {
+            top: 15%;
+            left: 25%;
+            animation-delay: -1s;
+        }
+
+        .sparkle-heart:nth-child(10) {
+            top: 25%;
+            right: 15%;
+            animation-delay: -1.5s;
+        }
+
+        .sparkle-heart:nth-child(11) {
+            top: 65%;
+            left: 10%;
+            animation-delay: -0.5s;
+        }
+
+        .sparkle-heart:nth-child(12) {
+            top: 75%;
+            right: 25%;
+            animation-delay: -2s;
+        }
+
+        /* Profil fotoğrafı - orijinal stilinizi koruyoruz */
+        .profil-foto {
+            width: 300px;
+            /* Fotoğraf çerçevesini küçülttük */
+            height: 350px;
+            /* Fotoğraf çerçevesini küçülttük */
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ff69b4, #ffb6c1);
+            /* Pembe renk geçişi */
+            padding: 5px;
+            /* Çerçeve kalınlığını azalttık */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            z-index: 10;
+            /* Animasyonların üzerinde durması için */
+            animation: profileGlow 4s ease-in-out infinite;
+        }
+
+        .profil-foto img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid white;
+            /* Fotoğrafın etrafındaki beyaz kenarlığı küçülttük */
+            transition: transform 0.3s ease;
+        }
+
+        .profil-foto:hover img {
+            transform: scale(1.05);
+        }
+
+        .sag-bolum {
+            flex-basis: 60%;
+            padding-left: 50px;
+        }
+
+        .sag-bolum .unvan {
+            color: #ff69b4;
+            font-weight: bold;
+            font-size: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .sag-bolum .baslik {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin: 10px 0;
+            line-height: 1.2;
+        }
+
+        .sag-bolum .aciklama {
+            font-size: 1.1rem;
+            color: #555;
+            max-width: 500px;
+            align-items: center;
+            margin: 0 auto;
+        }
+
+        .butonlar {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            /* Butonları ortalamak için bu satırı ekledik */
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-proje {
+            background-color: #ff69b4;
+            color: white;
+            box-shadow: 0 5px 15px rgba(255, 105, 180, 0.4);
+        }
+
+        .btn-proje:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.6);
+        }
+
+        .btn-iletisim {
+            background-color: #f8f8f8;
+            color: #ff69b4;
+            border: 2px solid #ff69b4;
+        }
+
+        .btn-iletisim:hover {
+            background-color: #ff69b4;
+            color: white;
+        }
+
+        /* ANİMASYON KEYFRAMES */
+        @keyframes floatUpDown {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+                opacity: 0.6;
+            }
+
+            50% {
+                transform: translateY(-25px) rotate(180deg);
+                opacity: 1;
+            }
+        }
+
+        @keyframes rotateClockwise {
+            from {
+                transform: translate(-50%, -50%) rotate(0deg);
+            }
+
+            to {
+                transform: translate(-50%, -50%) rotate(360deg);
+            }
+        }
+
+        @keyframes rotateCounterClockwise {
+            from {
+                transform: translate(-50%, -50%) rotate(0deg);
+            }
+
+            to {
+                transform: translate(-50%, -50%) rotate(-360deg);
+            }
+        }
+
+        @keyframes sparkleHeartbeat {
+
+            0%,
+            100% {
+                opacity: 0.4;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.3);
+            }
+        }
+
+        @keyframes profileGlow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);
+            }
+
+            50% {
+                box-shadow: 0 0 30px rgba(255, 105, 180, 0.6);
+            }
+        }
+
+        /* Ekran küçük olduğunda font boyutlarını küçülterek uyumlu olmasını sağlarız. */
+        @media (max-width: 768px) {
+            .anasayfa {
+                flex-direction: column;
+                height: auto;
+                padding: 40px 20px;
+            }
+
+            .sol-bolum {
+                margin-bottom: 30px;
+            }
+
+            .animation-background {
+                width: 300px;
+                height: 300px;
+            }
+
+            .profil-foto {
+                width: 250px;
+                height: 300px;
+            }
+
+            .sag-bolum {
+                padding-left: 0;
+                text-align: center;
+            }
+
+            .sag-bolum .baslik {
+                font-size: 2.5rem;
+            }
+
+            .sag-bolum .aciklama {
+                font-size: 1rem;
+            }
+        }
+
+        /*hakkımda - Düzeltilmiş versiyon */
+        /*hakkımda - HTML'i değiştirmeden düzeltilmiş*/
+.about-section {
+    max-width: 900px;
+    margin: 30px auto 80px auto;
+    text-align: center;
+    position: relative;
+    z-index: 0;
+    /* Animasyonlar için extra alan */
+    padding: 70px 50px 100px 50px;
+}
+
+.about-animation {
+    position: relative;
+    padding: 50px 40px;
+    border-radius: 25px;
+    background-color: #fffffff2;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    z-index: 5;
+}
+
+/* Animasyon arka planı - kutunun etrafında daha büyük alan */
+.about-section .animation-background {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 800px; /* Çok daha büyük yapıyoruz */
+    height: 800px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: -1; /* Kutunun arkasına gönderiyoruz */
+}
+
+/* Wide background utility class: kullanıldığı her yerde about-section ile benzer geniş arkaplan sağlar */
+.wide-background {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 800px;
+    height: 800px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    /* Put the animation behind content but above section background */
+    z-index: 0;
+}
+
+.wide-background .floating-bubble {
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(45deg, rgba(255, 105, 180, 0.8), rgba(255, 182, 193, 0.6));
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.4);
+    animation: aboutFloatUpDown 6s ease-in-out infinite;
+    z-index: 0;
+}
+
+.wide-background .rotating-ring {
+    position: absolute;
+    border: 3px solid rgba(255, 105, 180, 0.4);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+.wide-background .sparkle-heart {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #ff69b4;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    animation: aboutSparkleHeartbeat 2s ease-in-out infinite;
+    z-index: 0;
+}
+
+.wide-background .floating-bubble:nth-child(1) {
+    width: 60px;
+    height: 60px;
+    top: -30%;
+    left: -25%;
+    animation-duration: 5s;
+    animation-delay: -1s;
+}
+
+.wide-background .floating-bubble:nth-child(2) {
+    width: 45px;
+    height: 45px;
+    top: 120%;
+    left: -20%;
+    animation-duration: 7s;
+    animation-delay: -2s;
+}
+
+.wide-background .floating-bubble:nth-child(3) {
+    width: 70px;
+    height: 70px;
+    top: -20%;
+    right: -30%;
+    animation-duration: 6s;
+    animation-delay: -3s;
+}
+
+.wide-background .floating-bubble:nth-child(4) {
+    width: 50px;
+    height: 50px;
+    bottom: -25%;
+    right: -15%;
+    animation-duration: 8s;
+    animation-delay: -4s;
+}
+
+.wide-background .floating-bubble:nth-child(5) {
+    width: 40px;
+    height: 40px;
+    top: 50%;
+    left: -35%;
+    animation-duration: 9s;
+    animation-delay: -2.5s;
+}
+
+.wide-background .floating-bubble:nth-child(6) {
+    width: 55px;
+    height: 55px;
+    top: 40%;
+    right: -40%;
+    animation-duration: 7.5s;
+    animation-delay: -1.5s;
+}
+
+.wide-background .rotating-ring:nth-child(7) {
+    width: 500px;
+    height: 500px;
+    border-top-color: rgba(238, 9, 121, 0.7);
+    border-right-color: rgba(218, 135, 222, 0.5);
+    animation: aboutRotateClockwise 15s linear infinite;
+}
+
+.wide-background .rotating-ring:nth-child(8) {
+    width: 700px;
+    height: 700px;
+    border-left-color: rgba(255, 182, 193, 0.6);
+    border-bottom-color: rgba(255, 105, 180, 0.4);
+    animation: aboutRotateCounterClockwise 20s linear infinite;
+}
+
+.wide-background .rotating-ring:nth-child(9) {
+    width: 900px;
+    height: 900px;
+    border-top-color: rgba(255, 182, 193, 0.3);
+    border-right-color: rgba(238, 9, 121, 0.2);
+    animation: aboutRotateClockwise 25s linear infinite;
+}
+
+.wide-background .sparkle-heart:nth-child(10) {
+    top: -25%;
+    left: 15%;
+    animation-delay: -1s;
+}
+
+.wide-background .sparkle-heart:nth-child(11) {
+    top: 120%;
+    right: 20%;
+    animation-delay: -2s;
+}
+
+.wide-background .sparkle-heart:nth-child(12) {
+    top: -15%;
+    right: 30%;
+    animation-delay: -1.5s;
+}
+
+.wide-background .sparkle-heart:nth-child(13) {
+    bottom: -20%;
+    left: 25%;
+    animation-delay: -2.5s;
+}
+
+.wide-background .sparkle-heart:nth-child(14) {
+    top: 50%;
+    left: -30%;
+    animation-delay: -1.8s;
+}
+
+.wide-background .sparkle-heart:nth-child(15) {
+    top: 40%;
+    right: -35%;
+    animation-delay: -2.2s;
+}
+
+/* Floating Bubbles - Daha geniş alana yayıyoruz */
+.about-section .floating-bubble {
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(45deg, rgba(255, 105, 180, 0.8), rgba(255, 182, 193, 0.6));
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.4);
+    animation: aboutFloatUpDown 6s ease-in-out infinite;
+    z-index: 0; /* Kutunun önünde */
+}
+
+.about-section .floating-bubble:nth-child(1) {
+    width: 60px;
+    height: 60px;
+    top: -30%;
+    left: -25%;
+    animation-duration: 5s;
+    animation-delay: -1s;
+}
+
+.about-section .floating-bubble:nth-child(2) {
+    width: 45px;
+    height: 45px;
+    top: 120%;
+    left: -20%;
+    animation-duration: 7s;
+    animation-delay: -2s;
+}
+
+.about-section .floating-bubble:nth-child(3) {
+    width: 70px;
+    height: 70px;
+    top: -20%;
+    right: -30%;
+    animation-duration: 6s;
+    animation-delay: -3s;
+}
+
+.about-section .floating-bubble:nth-child(4) {
+    width: 50px;
+    height: 50px;
+    bottom: -25%;
+    right: -15%;
+    animation-duration: 8s;
+    animation-delay: -4s;
+}
+
+.about-section .floating-bubble:nth-child(5) {
+    width: 40px;
+    height: 40px;
+    top: 50%;
+    left: -35%;
+    animation-duration: 9s;
+    animation-delay: -2.5s;
+}
+
+.about-section .floating-bubble:nth-child(6) {
+    width: 55px;
+    height: 55px;
+    top: 40%;
+    right: -40%;
+    animation-duration: 7.5s;
+    animation-delay: -1.5s;
+}
+
+/* Rotating rings - Çok büyük yapıyoruz */
+.about-section .rotating-ring {
+    position: absolute;
+    border: 3px solid rgba(255, 105, 180, 0.4);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+.about-section .rotating-ring:nth-child(7) {
+    width: 500px;
+    height: 500px;
+    border-top-color: rgba(238, 9, 121, 0.7);
+    border-right-color: rgba(218, 135, 222, 0.5);
+    animation: aboutRotateClockwise 15s linear infinite;
+}
+
+.about-section .rotating-ring:nth-child(8) {
+    width: 700px;
+    height: 700px;
+    border-left-color: rgba(255, 182, 193, 0.6);
+    border-bottom-color: rgba(255, 105, 180, 0.4);
+    animation: aboutRotateCounterClockwise 20s linear infinite;
+}
+
+.about-section .rotating-ring:nth-child(9) {
+    width: 900px;
+    height: 900px;
+    border-top-color: rgba(255, 182, 193, 0.3);
+    border-right-color: rgba(238, 9, 121, 0.2);
+    animation: aboutRotateClockwise 25s linear infinite;
+}
+
+/* Sparkle Hearts - Kutunun dışına yerleştiriyoruz */
+.about-section .sparkle-heart {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #ff69b4;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    animation: aboutSparkleHeartbeat 2s ease-in-out infinite;
+    z-index: 0;
+}
+
+.about-section .sparkle-heart:nth-child(10) {
+    top: -25%;
+    left: 15%;
+    animation-delay: -1s;
+}
+
+.about-section .sparkle-heart:nth-child(11) {
+    top: 120%;
+    right: 20%;
+    animation-delay: -2s;
+}
+
+.about-section .sparkle-heart:nth-child(12) {
+    top: -15%;
+    right: 30%;
+    animation-delay: -1.5s;
+}
+
+.about-section .sparkle-heart:nth-child(13) {
+    bottom: -20%;
+    left: 25%;
+    animation-delay: -2.5s;
+}
+
+.about-section .sparkle-heart:nth-child(14) {
+    top: 50%;
+    left: -30%;
+    animation-delay: -1.8s;
+}
+
+.about-section .sparkle-heart:nth-child(15) {
+    top: 40%;
+    right: -35%;
+    animation-delay: -2.2s;
+}
+
+/* Hakkımda Bölümü Animasyon Keyframes */
+@keyframes aboutFloatUpDown {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.7;
+    }
+    50% {
+        transform: translateY(-30px) rotate(180deg);
+        opacity: 1;
+    }
+}
+
+@keyframes aboutRotateClockwise {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+@keyframes aboutRotateCounterClockwise {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(-360deg);
+    }
+}
+
+@keyframes aboutSparkleHeartbeat {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+    50% {
+        transform: scale(1.4);
+        opacity: 1;
+    }
+}
+
+/* Metin içeriği */
+.about-animation h2 {
+    position: relative;
+    z-index: 10;
+    color: #ff69b4;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.about-animation p {
+    position: relative;
+    z-index: 10;
+    font-size: 1.15rem;
+    color: #333;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.about-animation h4 {
+    position: relative;
+    z-index: 10;
+    color: #ff69b4;
+    font-size: 1.3rem;
+    margin: 30px 0 15px 0;
+}
+
+.about-animation ul {
+    position: relative;
+    z-index: 10;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.about-animation li {
+    margin: 10px 0;
+    color: #555;
+    font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-section {
+        padding: 50px 20px;
+    }
+    
+    .about-animation .animation-background {
+        width: 400px;
+        height: 400px;
+    }
+    
+    .about-animation .rotating-ring:nth-child(4) {
+        width: 300px;
+        height: 300px;
+    }
+    
+    .about-animation .rotating-ring:nth-child(5) {
+        width: 350px;
+        height: 350px;
+    }
+}
+/* Projeler bölümünü ortalamak için genel ayarlar */
+/* Projeler bölümünü ortalamak için genel ayarlar */
+.projects {
+  padding: 80px 20px;
+  background-color: #fae4f1;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Allow wide animation backgrounds to overflow and position behind content */
+.projects, .blog-list, .contact {
+    position: relative;
+    overflow: visible;
+    /* make section backgrounds transparent so wide animations are visible behind content */
+    background-color: transparent !important;
+}
+
+.projects > .project-card, .blog-list > h2, .blog-list > p, .contact .container {
+    position: relative;
+    z-index: 10; /* İçeriği arka plan animasyonunun önüne güvenli şekilde getir */
+}
+
+/* Ensure animation children remain behind content but above transparent background */
+.wide-background .floating-bubble,
+.wide-background .rotating-ring,
+.wide-background .sparkle-heart {
+    z-index: 1;
+}
+
+/* Her bir proje kartı için genel stil */
+.project-card {
+  display: flex;
+  flex-direction: column; /* Öğeleri dikey olarak sırala */
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+  min-height: 450px;
+  text-align: center; /* Kart içindeki tüm metinleri ortala */
+}
+
+/* Proje görselinin bulunduğu alan */
+.project-image {
+  /* Görselin boyutlarını ayarla */
+  width: 100%; 
+  max-height: 500px; /* Görselin maksimum yüksekliğini belirle */
+  overflow: hidden; /* Taşmaları engelle */
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  padding-top: 20px;
+}
+
+.project-image img {
+  width: 200px;
+  height: 400px;
+  height: auto; /* Görselin yüksekliğini otomatik ayarla */
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Proje detaylarının bulunduğu alan */
+.project-details {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Öğeleri yatayda ortala */
+}
+
+.project-title {
+  font-size: 1.5rem;
+  color: #f347ca;
+  margin-bottom: 1px;
+}
+
+.project-description {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Kullanılan teknolojiler için etiketler */
+.project-techs {
+  margin-bottom: 20px;
+}
+
+.tech-tag {
+  display: inline-block;
+  background-color: #e9e9e9;
+  color: #555;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  margin: 0 4px; /* Etiketler arası boşluk */
+  font-weight: bold;
+}
+
+/* Butonlar için stiller */
+.project-links {
+  display: flex;
+  flex-direction: column; /* Butonları alt alta sırala */
+  gap: 15px;
+  width: 100%;
+}
+
+.project-link {
+  display: block; /* Butonları tam genişlikte yap */
+  padding: 12px 25px;
+  background-color: #333;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.project-link:hover {
+  background-color: #555;
+  transform: translateY(-2px);
+}
+
+.tech-tag {
+  display: inline-block;
+  background-color: #e9e9e9;
+  color: #555;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+/* Butonlar için stiller */
+.project-links {
+    display: flex;
+    flex-direction: column; /* Butonları alt alta sırala */
+    align-items: center;    /* Butonları yatayda ortala */
+    gap: 15px;
+    flex-wrap: wrap; 
+}
+.project-link i {
+    margin-left: 10px; 
+    margin-top: 5px;
+   
+ }
+
+.project-link {
+  display: flex;
+  padding: 5px 5px;
+  background-color: #f673bb;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  width: 150px;
+  transition: background-color 0.3s, transform 0.3s;
+   justify-content: center
+}
+
+.project-link:hover {
+  background-color: #ebf1f0;
+  transform: translateY(-2px); /* Hafif yukarı kayma efekti */
+}
+/* İletişim bölümü için ana konteyner */
+.contact {
+    padding: 60px 20px;
+    background-color: #fae4f1; /* Açık pembe arka plan */
+}
+
+/* Blog sayfası stilleri */
+.blog-sections {
+    max-width: 1100px;
+    margin: 40px auto 80px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+.blog-section h3 {
+    color: #92286f;
+    margin-bottom: 16px;
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.post-card {
+    background: linear-gradient(180deg, #ffffff, #fff6fb);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 6px 18px rgba(163, 46, 119, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.post-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(163, 46, 119, 0.12);
+}
+
+.post-card h4 {
+    color: #92286f;
+    margin: 0 0 8px 0;
+}
+
+.post-meta {
+    font-size: 0.85rem;
+    color: #a66a9a;
+    margin-bottom: 10px;
+}
+
+.post-card p {
+    color: #444;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.read-more {
+    display: inline-block;
+    padding: 8px 12px;
+    background: linear-gradient(90deg, #f598cb, #f5ceeb);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+@media (min-width: 900px) {
+    .blog-sections {
+        grid-template-columns: 1fr;
+    }
+}
+
+.info-icon-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background-color: #f673bb;
+    border: 1px solid #fff;
+    border-radius: 100%;
+}
+
+/* İkon rengi ayarı */
+    .info-iconn {
+        color: #fff; /* Pembe renk */
+        font-size: 16px;
+    }
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contact-title {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.contact-description {
+    font-size: 1.1rem;
+    color: black;
+    margin-bottom: 40px;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+/* İki sütunlu içerik alanı */
+.contact-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* İçerikleri yukarı hizala */
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Sol taraf: İletişim Bilgileri */
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.text-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 2px;
+}
+
+.info-title {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 15px;
+} 
+.info-title, .form-title {
+    text-align: left; /* Başlıkları sola hizala */
+}
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.info-link {
+    text-decoration: none; /* Altı çizgiyi kaldırır */
+    display: inline-block;
+    transition: color 0.3s;
+}
+
+/* Üzerine gelince rengi değiştir */
+.info-link:hover .gradient-text {
+    -webkit-text-fill-color: #820665; /* Belirlediğin koyu pembe renk */
+    background: none; /* Gradyanı kaldır */
+}
+.gradient-text {
+  background: linear-gradient(to right, #da87de, #ee0979);
+  -webkit-background-clip: text; /* Tarayıcı desteği için ön ek */
+  -webkit-text-fill-color: transparent; /* Metni şeffaf yap */
+  background-clip: text;
+  color: transparent; /* Fallback için renk */
+}
+
+.label {
+    color: #4b5563;
+    margin: 0;
+}
+
+/* Metnin kendi stilini koruması için */
+.info-text {
+  margin: 0; /* Paragrafın varsayılan boşluğunu kaldırır */
+}
+
+.info-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background: #fce4ec; /* Açık pembe arka plan */
+    border-radius: 50%;
+    color: #f347ca; /* Koyu pembe ikon rengi */
+    font-size: 1.2rem;
+}
+
+/* Sosyal Medya İkonları */
+.social-links {
+    margin-top: 30px;
+}
+
+.social-icons-wrapper {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background-color: #f347ca; /* Butonların koyu pembe rengi */
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.2rem;
+    transition: transform 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Sağ taraf: Mesaj Formu */
+.contact-form-wrapper {
+    flex: 1; /* Daha fazla alan kaplaması için */
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    min-width: 300px;
+}
+
+.form-title {
+    font-size: 1.5rem;
+    background-color: linear-gradient(to right, #f673bb, #f347ca);
+    background-clip: text;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 1px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #f347ca; /* Pembe odak rengi */
+    outline: none;
+}
+
+/* Gönder butonu */
+.submit-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to right, #f673bb, #f347ca); /* Pembe gradyan */
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    gap: 10px;
+    transition: transform 0.3s;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+}
+
+/* Duyarlı tasarım (Mobil uyumluluk) */
+@media (max-width: 768px) {
+    .contact-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contact-info,
+    .contact-form-wrapper {
+        width: 100%;
+    }
+}
+/* Ana footer bölümü */
+.main-footer {
+    background-color:#111827; /* Koyu lacivert/mor tonu */
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Footer içeriğini ortalayan kapsayıcı */
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Başlık ve alt başlık */
+.footer-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #f347ca; /* Pembe renk */
+}
+
+.footer-subtitle {
+    font-size: 1rem;
+    color: #ccc; /* Açık gri tonu */
+    margin-bottom: 20px;
+}
+
+/* Sosyal medya ikonları */
+.footer-social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #f347ca; /* Pembe ikon arka planı */
+    color: #fff;
+    font-size: 1.2rem;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.footer-social-icon:hover {
+    transform: scale(1.1);
+    background-color: #a443a6; /* Hover'da koyu pembe tonu */
+}
+
+/* Telif hakkı metni */
+.footer-copyright {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-top: 20px;
+}
+
+/* Made in Bolt kısmı */
+.footer-made-by {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+.made-by-link {
+    background: linear-gradient(to right, #da87de, #ee0979);
+    color: #f347ca; /* Pembe renk */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.made-by-link:hover {
+    color: #a443a6;
+}
